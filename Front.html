@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Diagnosis</title>
+        <link rel="stylesheet" href="\static\front.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="title">Login</div>
+            <div class="form">
+                <form action="#">
+                    <div class="user-details">
+                        <div class="input">
+                            <span class="details">Full name</span>
+                            <input type="text" placeholder="Enter your name" required>
+                        </div>
+                        <div class="input">
+                            <span class="mail">Email</span>
+                            <input type="email" placeholder="@gmail.com" required>
+                        </div>
+                        <div class="input">
+                            <span class="password">Password</span>
+                            <input type="password" placeholder=" password" required>
+                        </div>
+                    </div>
+                    <div class="dnthave">
+                        <a href="{{ url_for('register') }}">
+                            Click here to Register?
+                        </a>
+                    </div>
+                    <div class="button">
+                        <a href="{{ url_for('newinfo') }}">Next</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

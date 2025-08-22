@@ -1,0 +1,127 @@
+
+/* General body styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: hwb(175 13% 25%);
+  color: #080808;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/*Logout button*/
+a {
+  margin-left: 90%;
+  background-color: rgb(24, 150, 118);
+  color: white;
+
+  text-decoration: none;
+  font-size: large;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  font-weight: bold;
+
+  padding: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+
+  border-radius: 80px;
+  box-shadow: 0 4px 8px rgb(2, 97, 65);
+  max-width: 570px;
+  transition: background-color 0.3s ease;
+}
+
+a:hover{
+  transition: color 0.5s ease;
+  background-color:rgb(249, 252, 252);
+  color: black;
+}
+
+/* Heading styling */
+h2 {
+  text-align: center;
+  color: #101418;
+  margin-bottom: 20px;
+}
+
+/* Question styling */
+.question {
+  margin-bottom: 30px;
+  background-color: hwb(160 60% 10%);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgb(2, 97, 65);
+  max-width: 570px;
+  width: 100%;
+}
+
+.question label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Options styling */
+.options {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  margin-top: 15px;
+
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: normal;
+}
+
+/* Input styling */
+input[type="radio"] {
+  accent-color:rgb(9, 56, 46);
+}
+
+/* Button styling */
+button[type="submit"] {
+  background-color:rgb(24, 150, 118);
+  font-weight: bold;
+  color: rgb(255, 248, 248);
+  border-color: transparent;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  width: 100%;
+  align-content: center;
+  margin-top: 10px;
+  box-shadow: 0 4px 8px rgb(2, 97, 65);
+  transition: background-color 0.3s ease;
+}
+button{
+  transition: color 0.5s ease;
+}
+
+button[type="submit"]:hover {
+  background-color:rgb(249, 252, 252);
+  color: black;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  body {
+      padding: 10px;
+  }
+
+  .question {
+      padding: 15px;
+  }
+
+  .options {
+      flex-direction: column;
+  }
+}

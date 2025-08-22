@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>Health Care</title>
+        <link rel="stylesheet" href="/static/register.css">
+    </head>
+    <body>
+        <div class="fillup">
+            <h2>Registration</h2>
+            <div class="input">
+                <span class="details">First name</span>
+                <input type="text" required>
+            </div>
+            <div class="input">
+                <span class="details">Last name</span>
+                <input type="text" required>
+            </div>
+            <div class="input">
+                <span class="mail">Email</span>
+                <input type="email" required>
+            </div>
+            <div class="input">
+                <span class="phone">Phone Number</span>
+                <input type="number" required>
+            </div>
+            <div class="input">
+                <span class="pass">New password</span>
+                <input type="password" required>
+            </div>
+            <div class="input">
+                <span class="pass">Confirm password</span>
+                <input type="password" required>
+            </div>
+            <div class="submit">
+                <a href="{{ url_for('newinfo') }}">Submit</a>
+            </div>
+        </div>
+    </body>
+</html>

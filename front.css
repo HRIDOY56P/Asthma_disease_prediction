@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman',sans-serif;
+}
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg,#32faa3,#0a6965e8);
+}
+.container{
+    max-width: 500px;
+    max-block-size: 100vh;
+    width: 100%;
+    background: white;
+    padding-top: 3vh;
+    padding-bottom: 3vh;
+    padding-left: 10vh;
+    padding-right: 10vh;
+    border-radius: 10px;
+    box-shadow: 0 1px 10px rgb(0, 0, 0) ;
+}
+.container .title{
+    font-size: 20px;
+    height: 40px;
+    font-weight: 500;
+    position: relative;
+}
+.container .title::before{
+    content: '';
+    position: absolute;
+    bottom: 15px;
+    height: 3px;
+    width: 20px;
+    border-radius: 5px;
+    background: linear-gradient(180deg,#32faa3,#0a6965e8);
+}
+.container form .user-details{
+    display: flex;
+    flex-wrap:wrap;
+}
+form .user-details .input{
+    height: 60px;
+    width: 100%; 
+    
+}
+.user-details .input input{
+    height: 30px;
+    width: 100%;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    font-size: 15px;
+    border-bottom-width: 3px;
+    transition: all 0.5s ease;
+}
+.user-details .input input:focus,
+.user-details .input input:valid{
+    border-color:#32faa3;
+}
+
+form input[type="radio"]{
+    display: none;
+}
+
+form .dnthave a{
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    height: 100%;
+    font-weight: 100%;
+    padding-left: 11vh;
+
+}
+form .button{
+    height: 30px;
+    margin: 10px 0;
+}
+form .button a{
+    height: 100%;
+    width: 100%;
+    padding-left: 45%;
+    padding-right: 45%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    outline: none;
+    color: #f8eeee;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 5px;
+    letter-spacing: 1px;
+    background: linear-gradient(180deg,#32faa3,#0a6965e8);
+}
+form .button a:hover{
+    background: linear-gradient(-170deg,#2ee998,#0a6965e8);
+}
+
+@media (max-width: 584px){
+    .container{
+        max-width: 95%;
+    }
+    form .user-details .input{
+        margin-bottom: 15px;
+        width: 100%; 
+    }
+    .container form .user-details{
+        max-height: 300px;
+        overflow-y: scroll;
+    }
+    .user-details::-webkit-scrollbar{
+        width: 0;
+    }
+}
